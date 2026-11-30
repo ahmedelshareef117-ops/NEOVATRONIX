@@ -5,8 +5,9 @@ All published NEOVATRONIX post links, grouped by platform, newest first. Dates a
 | Platform | Items |
 |---|---|
 | [Instagram](#instagram) | 8 |
-| [Facebook](#facebook) | 19 |
+| [Facebook](#facebook) | 15 |
 | [TikTok](#tiktok) | 4 |
+| **Total** | **27** |
 
 ## Instagram
 
@@ -26,12 +27,8 @@ All published NEOVATRONIX post links, grouped by platform, newest first. Dates a
 | # | Date (Cairo) | Type | Caption (first line) | Link |
 |---|---|---|---|---|
 | 2 | 2026-11-28 20:00 | Reel | عايز بوردتك تتسلم بسرعة ومن غير ما الجودة تقع؟ | [Open](https://www.facebook.com/reel/29689382193989914/) |
-| 3 | 2026-11-28 20:00 | Story (image) | (no caption) | [Open](https://facebook.com/stories/122108163002927367/UzpfSVNDOjIyNTgxODU4ODUwNzUwNzk=/?view_single=1) |
-| 5 | 2026-11-27 20:38 | Story (video) | (no caption) | [Open](https://facebook.com/stories/122108163002927367/UzpfSVNDOjE2Nzk2OTA3MTAxOTIxODI=/?view_single=1) |
 | 6 | 2026-11-27 20:01 | Reel | بوردتك بتفصل من غير سبب؟ السبب ممكن يكون مكثف صغير | [Open](https://www.facebook.com/reel/2390275395097643/) |
-| 9 | 2026-11-26 17:00 | Story (image) | (no caption) | [Open](https://facebook.com/stories/122108163002927367/UzpfSVNDOjExMzMwMDg4ODk1NTEwMTk=/?view_single=1) |
 | 10 | 2026-11-26 17:00 | Photo | كل مشروع إلكتروني ناجح بيبدأ بفكرة | [Open](https://www.facebook.com/122198789660927367/posts/122199133160927367) |
-| 11 | 2026-11-25 23:36 | Story (video) | (no caption) | [Open](https://facebook.com/stories/122108163002927367/UzpfSVNDOjExNDU5OTQ1NzQ5NTQ1NDY=/?view_single=1) |
 | 13 | 2026-11-25 21:00 | Reel | كل دائرة إلكترونية ناجحة بتبدأ بفهم مكوّناتها! | [Open](https://www.facebook.com/reel/2442103806630042/) |
 | 15 | 2026-11-25 18:00 | Photo | مش لازم مشروعك يبدأ من الصفر، ومش لازم تطلب كل الخدمات مع بعض! | [Open](https://www.facebook.com/122198789660927367/posts/122199006128927367) |
 | 16 | 2026-11-24 21:00 | Reel | هل تعرف إن IC صغيرة ممكن تتحكم في توقيت وتشغيل دوائر إلكترونية كاملة؟ | [Open](https://www.facebook.com/reel/1903654307297119/) |
@@ -58,5 +55,4 @@ Account: @neovatronix_1
 
 ## Notes
 
-- Facebook stories may expire, so older story links can stop working.
 - Not included: LinkedIn and YouTube (no connected account found when the inventory was compiled).
