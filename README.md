@@ -18,6 +18,7 @@ NEOVATRONIX is a specialized firm in Printed Circuit Board (PCB) design, hardwar
 ## About these documents
 
 **Period covered:** September 2026 – February 2027 (6 months)
+
 **Document date:** December 2026
 
 These sections were written in December 2026, after the campaign period they start with. They cover the full six months, but the two halves are different in kind:
@@ -212,6 +213,7 @@ Two readings from the launch that the plan carries forward, both as things to te
 ## Part 3: December 2026 – February 2027 (the plan)
 
 **Window:** 12 weeks, Monday 7 December 2026 – Sunday 28 February 2027.
+
 **Cadence:** 2 publishing slots per week on each platform, 24 slots per platform in total. Carousels and recuts occupy a slot; nothing is published outside them.
 
 **Phase A: REPEAT (W1–W4, 7 December – 3 January).** Scale what already worked, and test the hook hypothesis.
