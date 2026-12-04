@@ -13,6 +13,7 @@ NEOVATRONIX is a specialized firm in Printed Circuit Board (PCB) design, hardwar
 | [KPIs](#kpis) | Every KPI the project measures, with its definition, source, owner and frequency, plus September–November 2026 actual results and proposed December 2026–February 2027 targets |
 | [Work Plan](#work-plan) | The six-month work plan: September–November 2026 as executed, and December 2026–February 2027 week by week with owners, outputs and the KPI each task moves |
 | [Team Members & Responsibilities](#team-members--responsibilities) | The five team roles and what each one owns |
+| [Page Links](#page-links) | The project's Facebook, TikTok and Instagram pages |
 | [Repository Link](#repository-link) | Where this project lives |
 
 ## About these documents
@@ -33,7 +34,7 @@ Nothing here was written before the campaign started.
 **Sources used**
 
 - Platform exports summarised in the project case study (December 2026): Instagram 3 Sep – 1 Dec 2026; Facebook 9 videos; TikTok 5 videos. The Facebook and TikTok exports do not state their period.
-- [`POST_LINKS.md`](POST_LINKS.md): 27 published post links, compiled 28 November 2026.
+- [`POST_LINKS.md`](POST_LINKS.md): 26 published post links (Instagram links updated 4 December 2026 to the new page; the others compiled 28 November 2026).
 - Anything not present in those sources is marked **N/A, record in Week 1** rather than estimated.
 
 **Baseline period.** September and October 2026 contain no published posts in the record. The first post of the campaign in `POST_LINKS.md` is a Facebook Reel on 2 November 2026; TikTok starts 18 November and Instagram 21 November. The baseline below is therefore the November launch window, not a full three months. The Instagram export is the only one with a stated period (3 Sep – 1 Dec), and all 8 of its posts fall in 21–28 November.
@@ -184,7 +185,7 @@ No posts were published in September or October in the project record. The first
 | Visual identity, templates and infographic style | Ahmed Aymen | Carousel and infographic layouts used from November |
 | Topic list, hooks and script approach | Mohamed | The hook-first caption style used from November |
 | Publishing setup: Facebook, Instagram and TikTok pages, handles and access | Nouran | [`PAGE_LINKS.md`](PAGE_LINKS.md) |
-| Content inventory: every published post, dated and linked | Ahmed | [`POST_LINKS.md`](POST_LINKS.md) (compiled 28 November, 27 links) |
+| Content inventory: every published post, dated and linked | Ahmed | [`POST_LINKS.md`](POST_LINKS.md) (26 links; Facebook and TikTok compiled 28 November, Instagram updated 4 December) |
 
 ## Part 2: November 2026 (launch, recorded)
 
@@ -317,6 +318,16 @@ The two series follow the case study: series 1 is practical PCB education, serie
 * **Responsibilities:**
   * Writing engaging marketing captions and hooks for Facebook posts and Reels.
   * Translating complex technical PCB engineering terms into clear, audience-friendly educational content and scripts.
+
+# Page Links
+
+| Platform | Page |
+|---|---|
+| Facebook | [NEOVATRONIX](https://www.facebook.com/NEOVATRONIX) |
+| TikTok | [@neovatronix_1](https://www.tiktok.com/@neovatronix_1) |
+| Instagram | [@neovatronix.1](https://www.instagram.com/neovatronix.1/) |
+
+The Instagram link is the new page. The earlier Instagram page was closed, so its post links were replaced in [`POST_LINKS.md`](POST_LINKS.md). The September–November Instagram figures in the KPI sections come from the earlier page's export and stay as recorded.
 
 # Repository Link
 
