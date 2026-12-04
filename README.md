@@ -87,13 +87,13 @@ Carousels and recuts occupy a slot. They are not extra output on top of the two 
 | Items published | 8 | 24 (2 per week) | The team published 8 posts in 8 days in November, so 2 per week is inside demonstrated capacity |
 | Accounts reached | 8,793 | 12,000 | 8 posts reached 8,793 accounts, 1,099 per post. 24 posts at the same per-post reach would sum to 26,379; cumulative unique reach grows more slowly than the sum, so the target is set at about half |
 | Impressions | 9,968 | 13,500 | 1.13 impressions per account reached, held on 12,000 reached (1.13 × 12,000 = 13,604) |
-| Content interactions | 526 | 700 | Measured 5.28% interactions per impression, held on 13,500 impressions (712) |
+| Content interactions | 526 | 600+ | Case study SMART objective for the next 90 days. The measured 5.28% interactions per impression would allow 712 on 13,500 impressions, so 600+ is the stated target rather than the arithmetic ceiling |
 | Engagement rate | 5.28% | ≥ 5.3% | Hold the measured rate. Volume comes from cadence, not from a higher rate |
 | Engaged accounts | 299 | 400 | Measured 3.40% of reached accounts engaged, held on 12,000 (408) |
 | Reel shares | 101 | 130 | +29% on the measured 101, following the CTA work in January |
 | Reel saves | 84 | 110 | +31% on the measured 84, same driver |
 | Comments | 10 | 25 | Measured 10 across 8 posts. The plan adds a question CTA to every post |
-| Profile visits | 97 | 290 | 97 from 8 posts is 12.1 per post. 24 posts at the same rate is 291 |
+| Profile visits | 97 | 125+ | Case study SMART objective for the next 90 days. The measured 12.1 profile visits per post would allow 291 across 24 posts, so 125+ is the stated target rather than the arithmetic ceiling |
 | Link clicks | 1 | 20 | Measured 1, with no CTA path in the bio link. A CTA route is added in January |
 | Followers gained | N/A, record in Week 1 | Set in Week 2 from that baseline | Not present in the supplied export |
 | DMs and enquiries | N/A, record in Week 1 | Set in Week 2 from that baseline | Not present in the supplied export |
@@ -220,22 +220,22 @@ Two readings from the launch that the plan carries forward, both as things to te
 
 ### The 24 publishing slots
 
-Slot A publishes on Tuesday, Slot B on Friday, on all three platforms. "Video" means one video cross-posted to Instagram, Facebook and TikTok. "Carousel" goes to Instagram and Facebook; on those weeks TikTok's second slot is a recut of an earlier video.
+The two series follow the case study: series 1 is practical PCB education, series 2 is process demonstrations. Slot A publishes on Tuesday, Slot B on Friday, on all three platforms. "Video" means one video cross-posted to Instagram, Facebook and TikTok. "Carousel" goes to Instagram and Facebook; on those weeks TikTok's second slot is a recut of an earlier video.
 
 | Week | Dates | Slot A (Tue) | Slot B (Fri) |
 |---|---|---|---|
-| W1 | 7–13 Dec | Video: series 1, episode 1 (curiosity hook) | Video: series 2, episode 1 (technical problem/solution) |
+| W1 | 7–13 Dec | Video: practical PCB education, episode 1 (curiosity hook) | Video: process demonstrations, episode 1 |
 | W2 | 14–20 Dec | Video: hook test, version A (curiosity hook) | Video: hook test, version B (plain descriptive opening), same topic |
-| W3 | 21–27 Dec | Video: series 1, episode 2 | Carousel (IG + FB) and TikTok recut |
-| W4 | 28 Dec – 3 Jan | Video: series 2, episode 2 | Video: series 1, episode 3 |
-| W5 | 4–10 Jan | Video: series 2, episode 3, with CTA | Video: series 1, episode 4, with CTA |
-| W6 | 11–17 Jan | Video: series 2, episode 4, with CTA | Carousel (IG + FB) and TikTok recut |
-| W7 | 18–24 Jan | Video: series 1, episode 5, with CTA | Video: what a project brief should contain |
-| W8 | 25–31 Jan | Video: series 2, episode 5, with CTA | Video: series 1, episode 6, with CTA |
-| W9 | 1–7 Feb | Video: series 2, episode 6 | Carousel (IG + FB) and TikTok recut |
-| W10 | 8–14 Feb | Video: series 1, episode 7 | Video: answers to the audience's own questions |
-| W11 | 15–21 Feb | Video: series 2, episode 7 | Video: long-form test, 60–90 seconds |
-| W12 | 22–28 Feb | Video: series 1, episode 8 | Carousel (IG + FB) and TikTok recut |
+| W3 | 21–27 Dec | Video: practical PCB education, episode 2 | Carousel (IG + FB) and TikTok recut |
+| W4 | 28 Dec – 3 Jan | Video: process demonstrations, episode 2 | Video: practical PCB education, episode 3 |
+| W5 | 4–10 Jan | Video: process demonstrations, episode 3, with CTA | Video: practical PCB education, episode 4, with CTA |
+| W6 | 11–17 Jan | Video: process demonstrations, episode 4, with CTA | Carousel (IG + FB) and TikTok recut |
+| W7 | 18–24 Jan | Video: practical PCB education, episode 5, with CTA | Video: what a project brief should contain |
+| W8 | 25–31 Jan | Video: process demonstrations, episode 5, with CTA | Video: practical PCB education, episode 6, with CTA |
+| W9 | 1–7 Feb | Video: process demonstrations, episode 6 | Carousel (IG + FB) and TikTok recut |
+| W10 | 8–14 Feb | Video: practical PCB education, episode 7 | Video: answers to the audience's own questions |
+| W11 | 15–21 Feb | Video: process demonstrations, episode 7 | Video: long-form test, 60–90 seconds |
+| W12 | 22–28 Feb | Video: practical PCB education, episode 8 | Carousel (IG + FB) and TikTok recut |
 
 **Slot totals:** 20 videos, 4 carousels, 4 recuts. Per platform: Instagram 20 Reels + 4 carousels = 24; Facebook 20 videos + 4 carousels = 24; TikTok 20 videos + 4 recuts = 24. These are the numbers the volume targets in [KPIs](#kpis) are built on.
 
