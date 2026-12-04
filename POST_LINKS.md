@@ -1,26 +1,27 @@
 # Post Links
 
-All published NEOVATRONIX post links, grouped by platform, newest first. Dates and times are Cairo time. Source: Neovatronix content inventory (compiled 28 Nov 2026).
+All published NEOVATRONIX post links, grouped by platform, newest first. Dates and times are Cairo time. Source: Neovatronix content inventory (compiled 28 Nov 2026). Instagram links updated 4 Dec 2026 to the new page.
 
 | Platform | Items |
 |---|---|
-| [Instagram](#instagram) | 8 |
+| [Instagram](#instagram) | 7 |
 | [Facebook](#facebook) | 15 |
 | [TikTok](#tiktok) | 4 |
-| **Total** | **27** |
+| **Total** | **26** |
 
 ## Instagram
 
+Account: [@neovatronix.1](https://www.instagram.com/neovatronix.1/) (the current page; it replaces the earlier Instagram page, which was closed)
+
 | # | Date (Cairo) | Type | Caption (first line) | Link |
 |---|---|---|---|---|
-| 1 | 2026-11-28 21:01 | Reel | عايز بوردتك تتسلم بسرعة ومن غير ما الجودة تقع؟ | [Open](https://www.instagram.com/reel/DgS9M4PCk6y/) |
-| 4 | 2026-11-27 21:01 | Reel | بوردتك بتفصل من غير سبب؟ السبب ممكن يكون مكثف صغير | [Open](https://www.instagram.com/reel/DgQYfEsFA6C/) |
-| 8 | 2026-11-26 21:00 | Reel | كل دائرة إلكترونية ناجحة بتبدأ بفهم مكوّناتها! | [Open](https://www.instagram.com/reel/DgNzmwvHGEb/) |
-| 12 | 2026-11-25 21:01 | Reel | هل تعرف إن IC صغيرة ممكن تتحكم في توقيت وتشغيل دوائر إلكترونية كاملة؟ | [Open](https://www.instagram.com/reel/DgLO50ikld7/) |
-| 18 | 2026-11-23 22:44 | Reel | كل اختراع عظيم بيبدأ بفكرة مرسومة على ورقة، وفي Neovatronix بنحوّل الفكرة دي لبوردة حقيقية… | [Open](https://www.instagram.com/reel/DgGQ4b4RUsU/) |
-| 20 | 2026-11-22 20:41 | Carousel (14) | فاكر إنك عارف ESP32 كويس؟ | [Open](https://www.instagram.com/p/DgDeQUPkYL7/) |
-| 21 | 2026-11-21 21:01 | Reel | لما الإبداع يقابل التكنولوجيا، النتيجة بتكون أبعد من مجرد فكرة! | [Open](https://www.instagram.com/reel/DgA7pqnAgu9/) |
-| 23 | 2026-11-21 10:42 | Carousel (8) | من مجرد فكرة… لمنتج إلكتروني جاهز للتنفيذ! | [Open](https://www.instagram.com/p/Df_04ZPEZpO/) |
+| 1 | 2026-12-04 21:00 | Reel | بوردتك بتفصل من غير سبب؟ السبب ممكن يكون مكثف صغير | [Open](https://www.instagram.com/neovatronix.1/reel/DgiZ_tFTedC/) |
+| 2 | 2026-12-04 19:30 | Reel | إزاي رجل الكهف اخترع الدش؟ | [Open](https://www.instagram.com/neovatronix.1/reel/DgiPqL5K94P/) |
+| 3 | 2026-12-04 17:00 | Carousel | من مجرد فكرة... لمنتج إلكتروني جاهز! | [Open](https://www.instagram.com/neovatronix.1/p/Dgh-h9bDDWH/) |
+| 4 | 2026-12-03 22:00 | Reel | هل تعرف إن IC صغيرة ممكن تتحكم في توقيت وتشغيل دوائر إلكترونية كاملة؟ | [Open](https://www.instagram.com/neovatronix.1/reel/Dgf8DvQJX7q/) |
+| 5 | 2026-12-03 21:54 | Reel | كل دائرة إلكترونية ناجحة بتبدأ بفهم مكوّناتها! | [Open](https://www.instagram.com/neovatronix.1/reel/DgfuWZMhT-8/) |
+| 6 | 2026-12-03 18:00 | Reel | لما الإبداع يقابل التكنولوجيا، النتيجة بتكون أبعد من مجرد فكرة! | [Open](https://www.instagram.com/neovatronix.1/reel/DgfgiqGqplw/) |
+| 7 | 2026-12-02 23:54 | Carousel | 5 خرافات عن ESP32... والحقيقة ممكن تفاجئك! | [Open](https://www.instagram.com/neovatronix.1/p/DgdkQSqgPY_/) |
 
 ## Facebook
 
